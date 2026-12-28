@@ -1,0 +1,8 @@
+# Deze repository is alleen de presentatiepagina: alles negeren behalve README en docs/
+/*
+!/README.md
+!/README.nl.md
+!/README.de.md
+!/docs/
+!/.gitignore
+!/.gitattributes
