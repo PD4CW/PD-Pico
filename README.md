@@ -63,3 +63,5 @@ The area around the microcontroller and crystal was redesigned to add the tuning
 
 ---
 *Personal project by PD4CW. The pictures are renders of the design.*
+
+© 2026 PD4CW. All rights reserved. The design, renders and texts may not be copied, reproduced or used without written permission.

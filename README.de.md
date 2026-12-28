@@ -63,3 +63,5 @@ Der Bereich um den Mikrocontroller und den Quarz wurde neu aufgeteilt, um die La
 
 ---
 *Persönliches Projekt von PD4CW. Die Bilder sind Renderings des Entwurfs.*
+
+© 2026 PD4CW. Alle Rechte vorbehalten. Der Entwurf, die Renderings und die Texte dürfen ohne schriftliche Genehmigung nicht kopiert, vervielfältigt oder verwendet werden.

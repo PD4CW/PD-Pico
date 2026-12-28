@@ -63,3 +63,5 @@ Het gebied rond de microcontroller en het kristal is opnieuw ingedeeld om de lad
 
 ---
 *Persoonlijk project van PD4CW. De afbeeldingen zijn renders van het ontwerp.*
+
+© 2026 PD4CW. Alle rechten voorbehouden. Het ontwerp, de renders en de teksten mogen niet zonder schriftelijke toestemming worden gekopieerd, verveelvoudigd of gebruikt.
